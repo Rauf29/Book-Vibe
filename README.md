@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Book Vibe
 
-## Getting Started
+A Next.js book discovery app with a wishlist, read list and reading statistics.
 
-First, run the development server:
+**Live demo:** https://book-vibe-byrauf.netlify.app/
+
+## Features
+
+- Browse a catalogue of 9 books with cover, author, rating, page count and publication year.
+- Open a detail page for each book with full information.
+- Add books to a wishlist or a read list during the session, with duplicate checks and toast notifications.
+- Sort the read list by rating, number of pages or publication year.
+- View a chart of page counts for the books on your read list.
+
+## Tech stack
+
+- Next.js (App Router)
+- React
+- Tailwind CSS
+
+## Note on the data
+
+The book data is local demo content bundled with the project; there is no backend or external API. Wishlist and read-list state is kept in the browser session.
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open http://localhost:3000 in your browser.
